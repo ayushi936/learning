@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LearnHub — Online Learning Platform</title>
+</head>
+<body>
+  <header>
+    <h1>LearnHub</h1>
+    <p>Courses • Enrollment • Student Stories</p>
+  </header>
+
+  <!-- Search & Filters -->
+  <section>
+    <h2>Find a course</h2>
+    <form action="#" method="get">
+      <input name="q" type="text" placeholder="Search courses (eg. Python, Design)">
+      <select name="category">
+        <option value="">All categories</option>
+        <option>Programming</option>
+        <option>Design</option>
+        <option>Business</option>
+        <option>Personal Development</option>
+      </select>
+      <select name="level">
+        <option value="">All levels</option>
+        <option>Beginner</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+      </select>
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <!-- Course listings -->
+  <main>
+    <h2>Courses</h2>
+
+    <article>
+      <h3>Intro to Python</h3>
+      <p>Category: Programming • Level: Beginner • Duration: 8 weeks</p>
+      <p>Learn Python fundamentals, data types, control flow, and build small projects.</p>
+      <p>Price: Free</p>
+      <form action="#" method="post">
+        <input type="hidden" name="course_id" value="python-intro">
+        <label>
+          Enrollment option:
+          <select name="option">
+            <option value="audit">Audit (free)</option>
+            <option value="certificate">Certificate (+$49)</option>
+          </select>
+        </label>
+        <button type="submit">Enroll</button>
+      </form>
+    </article>
+
+    <article>
+      <h3>User Experience Design</h3>
+      <p>Category: Design • Level: Intermediate • Duration: 6 weeks</p>
+      <p>Practical UX process: research, wireframes, prototyping, usability testing.</p>
+      <p>Price: $129</p>
+      <form action="#" method="post">
+        <input type="hidden" name="course_id" value="ux-design">
+        <label>
+          Enrollment option:
+          <select name="option">
+            <option value="self-paced">Self-paced ($129)</option>
+            <option value="mentored">Mentored (+$299)</option>
+          </select>
+        </label>
+        <button type="submit">Enroll</button>
+      </form>
+    </article>
+
+    <article>
+      <h3>Business Analytics with Excel</h3>
+      <p>Category: Business • Level: Beginner • Duration: 4 weeks</p>
+      <p>Excel techniques for data analysis, dashboards, and decision support.</p>
+      <p>Price: $59</p>
+      <form action="#" method="post">
+        <input type="hidden" name="course_id" value="excel-analytics">
+        <label>
+          Enrollment option:
+          <select name="option">
+            <option value="self-paced">Self-paced ($59)</option>
+            <option value="cohort">Cohort (+$149)</option>
+          </select>
+        </label>
+        <button type="submit">Enroll</button>
+      </form>
+    </article>
+
+  </main>
+
+  <!-- Testimonials -->
+  <aside>
+    <h2>Student Testimonials</h2>
+    <blockquote>
+      <p>"Intro to Python helped me land my first developer job — the projects were practical."</p>
+      <footer>— Ananya R.</footer>
+    </blockquote>
+
+    <blockquote>
+      <p>"The mentored UX course transformed how I approach product design."</p>
+      <footer>— Marco L.</footer>
+    </blockquote>
+
+    <h3>Share your story</h3>
+    <form action="#" method="post">
+      <input name="name" type="text" placeholder="Your name" required>
+      <input name="course" type="text" placeholder="Course name" required>
+      <textarea name="testimonial" rows="4" placeholder="Write a short testimonial" required></textarea>
+      <label>
+        Rating:
+        <label><input type="radio" name="rating" value="5">5</label>
+        <label><input type="radio" name="rating" value="4">4</label>
+        <label><input type="radio" name="rating" value="3">3</label>
+        <label><input type="radio" name="rating" value="2">2</label>
+        <label><input type="radio" name="rating" value="1">1</label>
+      </label>
+      <button type="submit">Submit Testimonial</button>
+    </form>
+  </aside>
+
+  <!-- Instructors & Contact -->
+  <section>
+    <h2>Instructors</h2>
+    <ul>
+      <li>Priya Sharma — Data Scientist, 10 yrs experience</li>
+      <li>Daniel Kim — Product Designer, ex-FAANG</li>
+      <li>Sofia Martinez — Business Analyst</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© LearnHub — Build real skills. Replace form actions with backend endpoints to make this interactive.</p>
+  </footer>
+</body>
+</html>
